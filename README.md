@@ -4,14 +4,15 @@
 
 ### Software Developer & AI/ML Engineer
 
-**B.Tech Computer Science** · Building end-to-end Machine Learning systems, Generative AI apps, and Full-Stack Web Platforms
+**B.Tech Computer Science (VIT)** · Building end-to-end Machine Learning systems, Generative AI apps, and Full-Stack Web Platforms
 
 [![GitHub](https://img.shields.io/badge/GitHub-vikash0808-181717?style=for-the-badge&logo=github)](https://github.com/vikash0808)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://vikash0808.github.io/dawebprog/)
+[![Email](https://img.shields.io/badge/Email-vikasdhillan08%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vikasdhillan08@gmail.com)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Clock_App-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white)](https://vikash0808.github.io/clock-app/)
 
-<!-- Add your LinkedIn, Portfolio, or Email badges below whenever you're ready:
+<!-- Add your LinkedIn badge below whenever you're ready:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
 -->
 
 </div>
@@ -20,9 +21,10 @@
 
 ## 👨‍💻 About Me
 
+- 🎓 **Education:** B.Tech Computer Science student at **Vellore Institute of Technology (VIT)**.
 - 🤖 **AI & Machine Learning:** Building predictive ML pipelines, hyperparameter-tuned models (`XGBoost`, `Optuna`), low-latency `FastAPI` inference services, and `GenAI` applications.
-- 💻 **Software & Full-Stack Engineering:** Developing scalable backends, REST APIs, multi-tenant SaaS architectures, and responsive web applications across Python, JavaScript, and C#/.NET.
-- 🔬 **Engineering Focus:** Clean architecture, measurable model performance, practical deployment (`FastAPI`, `Streamlit`, `Gradio`, `Nginx`, `GitHub Pages`, `Hugging Face Spaces`).
+- 💻 **Software & Full-Stack Engineering:** Developing multi-tenant SaaS APIs, sliding-window rate limiters, REST backends, and responsive web apps across Python, JavaScript, and C#/.NET.
+- 🔬 **Engineering Focus:** Clean modular architecture, automated unit testing, security best practices, and practical deployment (`FastAPI`, `Flask`, `Streamlit`, `Gradio`, `Nginx`, `GitHub Pages`).
 - 🚀 **Open To:** Software Engineering and AI/ML Developer internships, roles, and impactful open-source collaborations.
 
 ---
@@ -47,6 +49,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -66,13 +69,13 @@
 
 | Project | Domain | Highlights | Stack |
 | :--- | :--- | :--- | :--- |
-| **[✈️ FareIQ — Flight Price Prediction Platform](https://github.com/vikash0808/FareIQ-----Intelligent-Flight-Price-Prediction-Platform)** | AI / ML | Trained on 300K+ Indian domestic flight records achieving **97.35% R²** and sub-100ms inference with an analytics dashboard & interactive UIs. | `Python` `XGBoost` `Optuna` `FastAPI` `Streamlit` `Gradio` |
-| **[💳 BillStream — Multi-Tenant B2B SaaS Billing Engine](https://github.com/vikash0808/BillStream---Multi-Tenant-B2B-SaaS-Billing-Engine)** | Backend / SaaS | Multi-tenant API usage metering, rate-limiting, and usage-based billing platform *(In Active Development)*. | `SaaS Architecture` `REST APIs` `Rate Limiting` |
-| **[🚩 CTF Leaderboard Platform](https://github.com/vikash0808/ctf-leaderboard-platform)** | Full-Stack | Capture The Flag competition platform with dynamic scoring, team/admin dashboards, anti-bruteforce flag checks, and Dockerized challenges. | `React` `Node.js` `Express` `MongoDB` `Nginx` |
-| **[🏢 AI Building Energy Simulation](https://github.com/vikash0808/Ai---Building-age)** | AI / Simulation | Python automation pipeline for EnergyPlus `.idf` building model parsing, programmatic HVAC cooling setpoint control, and `eplusout.csv` analytics. | `Python` `Pandas` `EnergyPlus` |
-| **[💡 GenAI Motivation Generator](https://github.com/vikash0808/Generates-Motivational-Messages-With-Gen-AI)** | GenAI / Web | Full-stack mood-aware motivational message generator integrating OpenAI GPT models via a Flask REST backend. | `Python` `Flask` `OpenAI API` `JavaScript` |
-| **[⏰ Clock App](https://github.com/vikash0808/clock-app)** · [Live Demo](https://vikash0808.github.io/clock-app/) | Frontend | Zero-dependency timekeeping suite with 60fps trigonometry-rendered analog dial, Web Audio API alarm synthesis, stopwatch, timer, and world clock. | `JavaScript` `HTML5` `CSS3` `Web Audio API` |
-| **[💼 HMEL Job Portal](https://github.com/vikash0808/HEML-Porject)** | Enterprise Web | Role-based recruitment workflow system featuring Admin, Approval, and Applicant dashboards with end-to-end job lifecycle management. | `C#` `ASP.NET` `Web Forms` |
+| **[✈️ FareIQ — Flight Price Prediction Platform](https://github.com/vikash0808/FareIQ-----Intelligent-Flight-Price-Prediction-Platform)** | AI / ML | Trained on 300K+ Indian domestic flight records achieving **97.35% R²** and sub-100ms inference with FastAPI, Streamlit dashboard & Gradio UI. | `Python` `XGBoost` `Optuna` `FastAPI` `Streamlit` `Gradio` |
+| **[💳 BillStream — Multi-Tenant B2B SaaS Billing Engine](https://github.com/vikash0808/BillStream---Multi-Tenant-B2B-SaaS-Billing-Engine)** | Backend / SaaS | Multi-tenant API billing & sliding-window rate-limiting REST engine with SHA-256 API keys, usage metering, quota caps & itemized invoicing. | `Python` `Flask` `SQLite` `Rate Limiting` |
+| **[🚩 CTF Leaderboard Platform](https://github.com/vikash0808/ctf-leaderboard-platform)** | Full-Stack | Capture The Flag competition platform with dynamic scoring, team/admin dashboards, hardened auth/NoSQL sanitization & Nginx reverse proxy. | `React` `Node.js` `Express` `MongoDB` `Nginx` |
+| **[🏢 AI Building Energy Simulation](https://github.com/vikash0808/Ai---Building-age)** | AI / Simulation | Python CLI pipeline (`--demo` + EnergyPlus mode) for safe `.idf` cooling setpoint control and `eplusout.csv` energy analytics. | `Python` `Pandas` `EnergyPlus` |
+| **[💡 GenAI Motivation Generator](https://github.com/vikash0808/Generates-Motivational-Messages-With-Gen-AI)** | GenAI / Web | Full-stack mood-aware motivational generator powered by Flask + OpenAI v1 SDK with offline fallback mode and persistent UI history. | `Python` `Flask` `OpenAI API` `JavaScript` |
+| **[⏰ Clock App](https://github.com/vikash0808/clock-app)** · [Live Demo](https://vikash0808.github.io/clock-app/) | Frontend | Zero-dependency timekeeping suite with 60fps trigonometry-rendered analog dial, Web Audio API alarms, stopwatch, timer, and world clock. | `JavaScript` `HTML5` `CSS3` `Web Audio API` |
+| **[💼 HMEL Job Portal](https://github.com/vikash0808/HEML-Porject)** | Enterprise Web | Role-based recruitment workflow system featuring Admin, Approval, and Applicant dashboards with SHA-256 auth and job CRUD. | `C#` `ASP.NET` `Web Forms` |
 
 ---
 
