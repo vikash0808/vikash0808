@@ -1,16 +1,94 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**vikash0808/vikash0808** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Vikash Dhillan 👋
 
-Here are some ideas to get you started:
+### Software Developer & AI/ML Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+**B.Tech Computer Science** · Building end-to-end Machine Learning systems, Generative AI apps, and Full-Stack Web Platforms
+
+[![GitHub](https://img.shields.io/badge/GitHub-vikash0808-181717?style=for-the-badge&logo=github)](https://github.com/vikash0808)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Clock_App-0A66C2?style=for-the-badge&logo=githubpages&logoColor=white)](https://vikash0808.github.io/clock-app/)
+
+<!-- Add your LinkedIn, Portfolio, or Email badges below whenever you're ready:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
 -->
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🤖 **AI & Machine Learning:** Building predictive ML pipelines, hyperparameter-tuned models (`XGBoost`, `Optuna`), low-latency `FastAPI` inference services, and `GenAI` applications.
+- 💻 **Software & Full-Stack Engineering:** Developing scalable backends, REST APIs, multi-tenant SaaS architectures, and responsive web applications across Python, JavaScript, and C#/.NET.
+- 🔬 **Engineering Focus:** Clean architecture, measurable model performance, practical deployment (`FastAPI`, `Streamlit`, `Gradio`, `Nginx`, `GitHub Pages`, `Hugging Face Spaces`).
+- 🚀 **Open To:** Software Engineering and AI/ML Developer internships, roles, and impactful open-source collaborations.
+
+---
+
+## 🛠️ Tech Stack
+
+### AI / ML & Data Science
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EB5E28?style=for-the-badge&logo=xgboost&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Optuna](https://img.shields.io/badge/Optuna-1C75BC?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white)
+
+### Backend & Full-Stack Development
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### Infrastructure & Developer Tools
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Domain | Highlights | Stack |
+| :--- | :--- | :--- | :--- |
+| **[✈️ FareIQ — Flight Price Prediction Platform](https://github.com/vikash0808/FareIQ-----Intelligent-Flight-Price-Prediction-Platform)** | AI / ML | Trained on 300K+ Indian domestic flight records achieving **97.35% R²** and sub-100ms inference with an analytics dashboard & interactive UIs. | `Python` `XGBoost` `Optuna` `FastAPI` `Streamlit` `Gradio` |
+| **[💳 BillStream — Multi-Tenant B2B SaaS Billing Engine](https://github.com/vikash0808/BillStream---Multi-Tenant-B2B-SaaS-Billing-Engine)** | Backend / SaaS | Multi-tenant API usage metering, rate-limiting, and usage-based billing platform *(In Active Development)*. | `SaaS Architecture` `REST APIs` `Rate Limiting` |
+| **[🚩 CTF Leaderboard Platform](https://github.com/vikash0808/ctf-leaderboard-platform)** | Full-Stack | Capture The Flag competition platform with dynamic scoring, team/admin dashboards, anti-bruteforce flag checks, and Dockerized challenges. | `React` `Node.js` `Express` `MongoDB` `Nginx` |
+| **[🏢 AI Building Energy Simulation](https://github.com/vikash0808/Ai---Building-age)** | AI / Simulation | Python automation pipeline for EnergyPlus `.idf` building model parsing, programmatic HVAC cooling setpoint control, and `eplusout.csv` analytics. | `Python` `Pandas` `EnergyPlus` |
+| **[💡 GenAI Motivation Generator](https://github.com/vikash0808/Generates-Motivational-Messages-With-Gen-AI)** | GenAI / Web | Full-stack mood-aware motivational message generator integrating OpenAI GPT models via a Flask REST backend. | `Python` `Flask` `OpenAI API` `JavaScript` |
+| **[⏰ Clock App](https://github.com/vikash0808/clock-app)** · [Live Demo](https://vikash0808.github.io/clock-app/) | Frontend | Zero-dependency timekeeping suite with 60fps trigonometry-rendered analog dial, Web Audio API alarm synthesis, stopwatch, timer, and world clock. | `JavaScript` `HTML5` `CSS3` `Web Audio API` |
+| **[💼 HMEL Job Portal](https://github.com/vikash0808/HEML-Porject)** | Enterprise Web | Role-based recruitment workflow system featuring Admin, Approval, and Applicant dashboards with end-to-end job lifecycle management. | `C#` `ASP.NET` `Web Forms` |
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+![Vikash's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vikash0808&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vikash0808&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+*Always building, learning, and shipping.*
+
+</div>
